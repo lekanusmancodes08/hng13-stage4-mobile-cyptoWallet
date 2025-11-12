@@ -7,23 +7,37 @@ import { Platform } from 'react-native';
 
 const tintColorLight = '#0a7ea4';
 const tintColorDark = '#fff';
-
-export const Colors = {
+ 
+// Theme Configuration
+export const themes = {
   light: {
-    text: '#11181C',
-    background: '#fff',
-    tint: tintColorLight,
-    icon: '#687076',
-    tabIconDefault: '#687076',
-    tabIconSelected: tintColorLight,
+    bg: "#F9FBFF",          // cold white with faint blue
+    cardBg: "#FFFFFF",
+    primary: "#2A3E8C",     // strong navy blue
+    primaryDark: "#1B275E", // deep professional blue
+    text: "#1A1C2E",        // dark slate
+    textSecondary: "#5A6275",
+    border: "#E3E8F0",
+    surface: "#EDF2F9",
+    correct: "#2BAE66",
+    incorrect: "#D9534F",
+    unanswered: "#E0A800",
+    shadow: "#0000001A",
   },
+
   dark: {
-    text: '#ECEDEE',
-    background: '#151718',
-    tint: tintColorDark,
-    icon: '#9BA1A6',
-    tabIconDefault: '#9BA1A6',
-    tabIconSelected: tintColorDark,
+    bg: "#0E1428",          // cold near‑black blue
+    cardBg: "#16213E",
+    primary: "#4A6FEA",     // soft bright blue accent
+    primaryDark: "#2746B6",
+    text: "#E8EAF6",
+    textSecondary: "#B0B6CA",
+    border: "#1E2A52",
+    surface: "#1A2238",
+    correct: "#39D98A",
+    incorrect: "#FF6B6B",
+    unanswered: "#FFD93D",
+    shadow: "#00000066",
   },
 };
 
